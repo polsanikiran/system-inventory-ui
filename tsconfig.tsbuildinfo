@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/api/client.ts","./src/components/AiFilterBox.tsx","./src/components/DuckIcon.tsx","./src/components/InventoryGrid.tsx","./src/components/Layout.tsx","./src/lib/columns.ts","./src/lib/filtering.test.ts","./src/lib/filtering.ts","./vite.config.ts"],"version":"5.8.3"}
